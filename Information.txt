@@ -1,0 +1,18 @@
+Google Cloud provides global access to computing resources, offering services like virtual machines, storage, and data analytics through a global network of data centers. It uses a pay-as-you-go model with flexible pricing and offers a range of security services and compliance certifications. Key components include regions and isolated zones for redundancy, and users manage resources through projects.
+ 
+What It Is 
+A cloud computing platform:
+It provides access to physical servers, storage, and networking resources on demand, all accessible via the internet.
+A collection of services:
+Instead of buying hardware, users access software and hardware capabilities as "services".
+Key Concepts
+Regions and Zones: Google Cloud has data centers located in regions across the world. Each region is further divided into isolated zones to provide redundancy. 
+Google Cloud Platform (GCP): The collection of services and infrastructure that makes up Google Cloud. 
+Projects: Users organize resources and manage access through projects, each identified by a project ID. 
+Key Features
+Security:
+Leverages Google's own security infrastructure, including frontline intelligence from Mandiant, to protect data and applications. 
+Compliance:
+Undergoes regular audits against international standards like ISO/IEC 27001 and 27018 to ensure security and privacy. 
+Pay-as-you-go Pricing:
+Customers are only charged for the services they use, with no upfront or termination fees. 
